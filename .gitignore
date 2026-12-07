@@ -1,0 +1,7 @@
+data/
+*.csv
+*.parquet
+*.zip
+*.html
+.pgpass
+__pycache__/
